@@ -1,0 +1,153 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "booking": "Book Appointment",
+    "resources": "Resources",
+    "contact": "Contact",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "hero": {
+    "headline": "Your Mind Deserves a Safe Space",
+    "subheadline": "Compassionate, confidential therapy with Miss Pooja Sunil Ghadge, M.A. Clinical Psychology",
+    "cta": "Book Your Session Today"
+  },
+  "services": {
+    "title": "Services Tailored to Your Needs",
+    "anxiety": "Anxiety Counseling",
+    "stress": "Stress Management",
+    "relationship": "Relationship Counseling",
+    "career": "Career Guidance",
+    "individual": "Individual Therapy",
+    "child": "Child Psychology",
+    "learnMore": "Learn More"
+  },
+  "about": {
+    "title": "Meet Miss Pooja Sunil Ghadge",
+    "qualification": "M.A. Clinical Psychology",
+    "philosophy": "My Philosophy",
+    "journey": "My Journey"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "agreeToTerms": "I agree to Terms of Service",
+    "loginSuccess": "Welcome back!",
+    "signupSuccess": "Account created successfully!"
+  },
+  "booking": {
+    "title": "Book Your Appointment",
+    "selectService": "Select Service Type",
+    "selectDate": "Select Date",
+    "selectTime": "Select Time",
+    "sessionType": "Session Type",
+    "online": "Online",
+    "offline": "In-Person",
+    "yourDetails": "Your Details",
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "message": "Message (Optional)",
+    "proceed": "Proceed to Payment",
+    "confirmBooking": "Confirm Booking",
+    "bookingSuccess": "Appointment booked successfully!"
+  },
+  "payment": {
+    "title": "Payment",
+    "amount": "Amount",
+    "paymentMethod": "Payment Method",
+    "cardDetails": "Card Details",
+    "processing": "Processing Payment...",
+    "success": "Payment Successful!",
+    "failed": "Payment Failed",
+    "confirmation": "Your appointment is confirmed"
+  },
+  "dashboard": {
+    "overview": "Wellness Overview",
+    "appointments": "Appointments",
+    "moodTracker": "Mood Tracker",
+    "journal": "Journal",
+    "wellnessAssistant": "Mind Companion",
+    "resources": "Resources",
+    "sessionHistory": "Session History",
+    "settings": "Settings",
+    "welcome": "Welcome back, {name}!",
+    "upcomingSessions": "Upcoming Sessions",
+    "noUpcomingSessions": "No upcoming sessions scheduled"
+  },
+  "mood": {
+    "title": "Mood Tracker",
+    "today": "How are you feeling today?",
+    "excellent": "Excellent",
+    "good": "Good",
+    "neutral": "Neutral",
+    "low": "Low",
+    "difficult": "Difficult",
+    "intensity": "Intensity",
+    "notes": "Notes (Optional)",
+    "save": "Save Entry",
+    "weeklyTrend": "Weekly Trend",
+    "monthlyTrend": "Monthly Trend",
+    "statistics": "Statistics"
+  },
+  "journal": {
+    "title": "Journal",
+    "gratitude": "Gratitude Journal",
+    "reflection": "Reflection Journal",
+    "daily": "Daily Notes",
+    "writeEntry": "Write Entry",
+    "entryTitle": "Title",
+    "entryContent": "Content",
+    "create": "Create Entry",
+    "edit": "Edit Entry",
+    "delete": "Delete Entry",
+    "noEntries": "No entries yet. Start journaling!"
+  },
+  "wellnessAssistant": {
+    "title": "Mind Companion",
+    "subtitle": "Wellness Support & Guidance",
+    "disclaimer": "This is a wellness support tool and not a substitute for professional therapy. For medical concerns, please consult Miss Pooja.",
+    "placeholder": "Ask me about wellness, mindfulness, or relaxation techniques...",
+    "suggestedPrompts": [
+      "I'm feeling anxious",
+      "Stress relief techniques",
+      "Sleep improvement tips",
+      "Relaxation exercises"
+    ]
+  },
+  "footer": {
+    "description": "Premium wellness practice for mental health support",
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "whatsapp": "WhatsApp",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "date": "Date",
+    "time": "Time",
+    "status": "Status"
+  }
+}
